@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio Recovery 技术支持</title>
+  <style>
+    :root { --bg:#07111F; --panel:#0B1D33; --border:#254C76; --text:#F4F7FB; --muted:#B7C7DC; --info:#4589FF; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Segoe UI",Arial,sans-serif; background:var(--bg); color:var(--text); line-height:1.75; }
+    main { max-width:920px; margin:0 auto; padding:46px 22px; }
+    article { background:var(--panel); border:1px solid var(--border); border-radius:12px; padding:28px; }
+    h1 { margin:0 0 8px; font-size:32px; }
+    h2 { margin:28px 0 10px; font-size:21px; }
+    p, li { color:var(--muted); }
+    a { color:var(--info); }
+    .back { margin-top:24px; }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <h1>Portfolio Recovery 技术支持</h1>
+      <p>Portfolio Recovery 帮助用户复盘已有股票或基金持仓，估算回本压力，理解风险指标，并生成结构化的操作纪律参考报告。</p>
+
+      <h2>基本使用</h2>
+      <ol>
+        <li>输入 6 位股票或基金代码。</li>
+        <li>选择数据源：Auto、AkShare 或 Mock。</li>
+        <li>输入持仓数量，并输入成本价或当前盈亏百分比。</li>
+        <li>可以点击“获取最新行情”自动填入可用的最新价。</li>
+        <li>选择风险偏好、操作目标，以及是否允许加仓。</li>
+        <li>点击“生成分析报告”。</li>
+      </ol>
+
+      <h2>数据源说明</h2>
+      <p>Auto 模式会尝试多个公开数据源。根据可用情况，Portfolio Recovery 可能使用 AkShare 支持的数据源、新浪财经、腾讯财经、本地 Mock 数据或用户手动输入价格。生成的报告中会包含数据说明，帮助用户了解实际使用的数据来源。</p>
+      <p>如果公开数据源不可用、延迟、访问受限或字段不完整，应用可能 fallback 到其他可用数据源，或提示用户手动输入当前价格。</p>
+
+      <h2>保存分析历史</h2>
+      <p>如果用户保存报告，应用会在用户 Mac 本地保存输入数据和报告文本。保存记录用于个人复盘和问题排查。本应用不连接券商账户。</p>
+
+      <h2>常见问题排查</h2>
+      <ul>
+        <li>如果无法获取最新行情，请切换到 Auto 数据源，或手动输入当前价格。</li>
+        <li>如果技术指标显示数据不足，可能是该标的的历史行情数据源不可用或字段不完整。</li>
+        <li>如果基本面数据较少，可能是公开数据接口没有提供该标的完整财务字段。</li>
+        <li>如果无法保存历史记录，请检查应用是否可以写入本地 Application Support 目录。</li>
+        <li>如果通过安装包安装，首次启动后建议完全退出并重新打开应用再测试。</li>
+      </ul>
+
+      <h2>重要投资说明</h2>
+      <p>Portfolio Recovery 不是荐股软件，不是股票预测软件，不是自动交易软件，也不是券商客户端。报告仅用于学习、分析和风险管理参考，不保证回本、收益或未来市场表现。</p>
+
+      <h2>支持联系</h2>
+      <p>如需帮助，请使用 App Store 页面提供的支持联系方式。联系支持时，请尽量提供 macOS 版本、App 版本、选择的数据源、股票或基金代码，以及问题简述。请不要发送券商密码、资金账号、身份证件或其他敏感金融信息。</p>
+
+      <p class="back"><a href="index.html">返回 Portfolio Recovery 隐私与支持主页</a></p>
+    </article>
+  </main>
+</body>
+</html>

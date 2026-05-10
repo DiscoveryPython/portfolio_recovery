@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio Recovery Support</title>
+  <style>
+    :root { --bg:#07111F; --panel:#0B1D33; --border:#254C76; --text:#F4F7FB; --muted:#B7C7DC; --info:#4589FF; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    main { max-width:920px; margin:0 auto; padding:46px 22px; }
+    article { background:var(--panel); border:1px solid var(--border); border-radius:12px; padding:28px; }
+    h1 { margin:0 0 8px; font-size:32px; }
+    h2 { margin:28px 0 10px; font-size:21px; }
+    p, li { color:var(--muted); }
+    a { color:var(--info); }
+    .back { margin-top:24px; }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <h1>Portfolio Recovery Support</h1>
+      <p>Portfolio Recovery helps users review an existing stock or fund holding, estimate breakeven pressure, understand risk indicators, and generate a structured operation discipline report.</p>
+
+      <h2>Basic Use</h2>
+      <ol>
+        <li>Enter a six-digit stock or fund code.</li>
+        <li>Choose the data source: Auto, AkShare, or Mock.</li>
+        <li>Enter holding quantity and either cost price or current profit/loss percentage.</li>
+        <li>Optionally click Get Latest Quote to fill the latest available price.</li>
+        <li>Select risk preference, operation goal, and whether additional buying is allowed.</li>
+        <li>Click Generate Analysis Report.</li>
+      </ol>
+
+      <h2>Data Sources</h2>
+      <p>Auto mode may attempt multiple public data sources. Depending on availability, Portfolio Recovery may use AkShare-supported sources, Sina Finance, Tencent Finance, local mock data, or manually entered prices. The generated report includes a data source section so you can see which source was used.</p>
+      <p>If a public data source is unavailable, delayed, blocked, or returns incomplete fields, the app may fall back to another available source or ask you to enter the price manually.</p>
+
+      <h2>Saved Analysis History</h2>
+      <p>If you save a report, the app stores the input data and report text locally on your Mac. Saved reports are intended for personal review and troubleshooting. The app does not connect to a brokerage account.</p>
+
+      <h2>Troubleshooting</h2>
+      <ul>
+        <li>If the latest quote cannot be fetched, switch the data source to Auto or enter the current price manually.</li>
+        <li>If technical indicators show insufficient data, the historical market data source may be unavailable or incomplete for that symbol.</li>
+        <li>If fundamental data is limited, the public data interface may not provide full financial statement fields for the selected symbol.</li>
+        <li>If the app cannot save history, check that the app has permission to write to its local Application Support folder.</li>
+        <li>If the app was installed from a package, try quitting and reopening it after the first launch.</li>
+      </ul>
+
+      <h2>Important Investment Notice</h2>
+      <p>Portfolio Recovery is not a stock recommendation tool, not a stock prediction tool, not an automated trading app, and not a brokerage client. The report is for educational, analytical, and risk management reference only. It does not guarantee recovery, profit, or future market performance.</p>
+
+      <h2>Support Contact</h2>
+      <p>If you need help, please use the support contact method provided in the App Store listing. When contacting support, include your macOS version, app version, selected data source, stock or fund code, and a brief description of the issue. Do not send brokerage passwords, account numbers, identity documents, or other sensitive financial information.</p>
+
+      <p class="back"><a href="index.html">Back to Portfolio Recovery Privacy and Support</a></p>
+    </article>
+  </main>
+</body>
+</html>
